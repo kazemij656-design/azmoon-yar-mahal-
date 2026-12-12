@@ -1,0 +1,8 @@
+name = "azmoon-yar-mahal"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "azmoon-yar-mahal"
+database_id = "PUT_DATABASE_ID_HERE"
