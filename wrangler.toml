@@ -2,7 +2,12 @@ name = "azmoon-yar-mahal"
 main = "src/index.js"
 compatibility_date = "2026-12-12"
 
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
 [[d1_databases]]
 binding = "DB"
-database_name = "azmoon-yar-mahal"
-database_id = "PUT_DATABASE_ID_HERE"
+database_name = "azmoon-yar-mahal-db"
+database_id = "be50af86-33d8-4615-a109-3eeda022e930"
+migrations_dir = "migrations"
